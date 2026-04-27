@@ -6,20 +6,32 @@ English | 日本語
 Convert Agisoft Metashape equirectangular (spherical) camera exports into COLMAP text format, while generating rectilinear crops (top/front/right/back/left/bottom) from each 360° frame. Optional PLY is converted to points3D.txt (via Open3D).
 
 ---
-**Windows binary edition with GUI is sold on BOOTH. No need python command and easy to run!**
+**Windows binary edition with GUI is sold on BOOTH and Gumroad. No need python command and easy to run!**
 - [BOOTH URL] https://kotohibi-cg.booth.pm/ 
+- [Gumroad URL] https://kotohibi.gumroad.com/
   - Only binary edition can support the following features
     * Dual mask mode which can generate more accurate masks. 
        - Added a mode that performs mask processing with equirectangular and cubemap and fuses them at the end. 
        - Although the processing time will increase, the mask processing system has been improved.
        - <img src="docs/images/dual_mask_mode.png" alt="Dual mask mode" width="320" />
-       - See https://x.com/naribubu/status/2031004096975781946?s=20
+       - See https://x.com/naribubu/status/2031004096975781946
     * Export PNG file support
        - For better 3DGS training
     * V0.5.0
       - Coordinate conversion function for colmap data <br> * This function is developer option. Not supported*
         - https://x.com/kotohibi_3d/status/2040418910470910178
         - How to utilize with LiDAR SLAM : https://x.com/kotohibi_3d/status/2040637580149145909
+    * V0.6.0
+      - Supported custom mask and fixed some bugs.
+        - https://x.com/kotohibi_3d/status/2041909510047199539
+    * V0.7.0
+      - Able to export XMP file for RealityScan
+        - https://x.com/kotohibi_3d/status/2044779767002771827
+    * V0.8.0
+      - Available 360 and planar mixed image workflow
+      - When including planar images in camera.xml, undistort them as pinhole model. (Mixed SfM needed in Metashape in advance)
+      - Even able to export camera pose both of cubemap and planar in XMP files for RealityScan (*dev option*)
+      - https://x.com/kotohibi_3d/status/2048018154304188725
 ---
 
 Refer to the detail workflow
